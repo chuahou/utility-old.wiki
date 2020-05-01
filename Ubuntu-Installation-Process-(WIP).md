@@ -10,6 +10,7 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
     1. `cd utility`
     1. `sudo ./setup_sudo.sh`
     1. `./setup_nonsudo.sh`
+1. Use GNOME tweaks to change fonts and acceleration profile
 
 These tasks can be performed alongside running setup:
 
@@ -18,3 +19,9 @@ These tasks can be performed alongside running setup:
     1. Enable bookmarks bar
     1. Disable playlist autoplay in YouTube enhancer
 1. Adjust power options in `gnome-control-center`
+
+Applications requiring manual login/configuration ASAP:
+
+1. eduroam
+1. NordVPN
+1. Telegram
