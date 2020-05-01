@@ -1,1 +1,3 @@
-Welcome to the utility wiki!
+# Links
+
+- Personal [installation instructions](Ubuntu-Installation-Process-(WIP)) for Ubuntu
