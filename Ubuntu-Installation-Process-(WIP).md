@@ -6,11 +6,11 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
 1. Clone this repo:
     1. `mkdir Projects && cd Projects`
     1. `git clone https://chuahou@github.com/chuahou/utility.git`
-1. Run setup scripts:
+1. Run setup scripts
     1. `cd utility`
     1. `sudo ./setup_sudo.sh`
     1. `./setup_nonsudo.sh`
-1. Use GNOME tweaks to change fonts and acceleration profile
+1. Use GNOME tweaks to change fonts, disable suspend on lid close and set acceleration profile to flat
 
 These tasks can be performed alongside running setup:
 
