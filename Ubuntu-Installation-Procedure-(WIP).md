@@ -42,6 +42,9 @@ These tasks can be performed alongside running setup:
     1. Enable bookmarks bar
     1. Disable playlist autoplay in YouTube enhancer
 1. Adjust power options in `gnome-control-center`
+1. Change keyboard shortcuts (see image)
+
+![Shortcuts to change](https://imgur.com/a/0DSeRqG)
 
 Applications requiring manual login/configuration ASAP:
 
