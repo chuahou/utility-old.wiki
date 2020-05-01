@@ -44,7 +44,7 @@ These tasks can be performed alongside running setup:
 1. Adjust power options in `gnome-control-center`
 1. Change keyboard shortcuts (see image)
 
-![Shortcuts to change](https://imgur.com/a/0DSeRqG)
+![Shortcuts to change](https://i.imgur.com/OtRpPMC.png)
 
 Applications requiring manual login/configuration ASAP:
 
