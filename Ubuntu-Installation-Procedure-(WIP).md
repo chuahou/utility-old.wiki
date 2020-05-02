@@ -33,7 +33,8 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
     1. Use fontforge to generate font
     1. `cp *.ttf ~/.fonts/`
 1. Setup ibus and ibus-mozc (TODO)
-1. Grub options (TODO)
+1. Kernel parameters (TODO)
+    1. On CH-19MN: `nvidia-drm.modeset=1`
 
 These tasks can be performed alongside running setup:
 
