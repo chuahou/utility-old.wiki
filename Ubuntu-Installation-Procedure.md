@@ -32,14 +32,17 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
     1. `cd badfont`
     1. Use fontforge to generate font
     1. `cp *.ttf ~/.fonts/`
-1. Setup ibus and ibus-mozc (TODO)
+1. Setup ibus and ibus-mozc
+    1. Use gnome-control-center to add Japanese (Mozc)
+    1. Setup shortcuts in Mozc for Hiragana mode (dammit Mozc)
+    1. Logout and login
 
 These tasks can be performed alongside running setup:
 
 1. Login to Firefox and configure:
     1. Enable bookmarks bar
     1. Disable playlist autoplay in YouTube enhancer
-1. Adjust power options in `gnome-control-center`
+1. Adjust power options in gnome-control-center
 1. Change keyboard shortcuts (see image)
 1. Disable system sounds
 
