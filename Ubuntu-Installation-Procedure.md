@@ -47,6 +47,7 @@ These tasks can be performed alongside running setup:
 1. Disable system sounds
 
 ![Shortcuts to change](https://i.imgur.com/OtRpPMC.png)
+![More shortcuts to change](https://i.imgur.com/8StqS9a.png)
 
 Applications requiring manual login/configuration ASAP:
 
