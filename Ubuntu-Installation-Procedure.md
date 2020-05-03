@@ -44,9 +44,9 @@ These tasks can be performed alongside running setup:
     1. Disable playlist autoplay in YouTube enhancer
 1. Adjust power options in gnome-control-center
 1. Change keyboard shortcuts (see image)
+    1. Disable default screenshot tools and bind `Print` to `flameshot gui`
 1. Disable system sounds
 
-![Shortcuts to change](https://i.imgur.com/OtRpPMC.png)
 ![More shortcuts to change](https://i.imgur.com/8StqS9a.png)
 
 Applications requiring manual login/configuration ASAP:
