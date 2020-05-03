@@ -17,14 +17,6 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
     1. `cd .dotfiles`
     1. `./install.sh`
 1. Reboot
-1. Clone and install ca-huel-la
-    1. `cd ~/Projects`
-    1. `git clone https://chuahou@github.com/chuahou/ca-huel-la.git`
-    1. `cd ca-huel-la`
-    1. `./quick_build.sh`
-    1. `sudo apt --fix-broken-install`
-    1. `rm ../regolith-*.deb`
-    1. `regolith-look refresh`
 1. Set GNOME terminal profile
 1. Manually update badfont (if necessary)
     1. `cd ~/Projects`
