@@ -29,6 +29,8 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
     1. Use gnome-control-center to add Japanese (Mozc)
     1. Setup shortcuts in Mozc for Hiragana mode (dammit Mozc)
     1. Logout and login
+1. Make default editor neovim
+	1. `sudo update-alternatives --config editor`
 
 These tasks can be performed alongside running setup:
 
