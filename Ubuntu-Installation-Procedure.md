@@ -47,6 +47,6 @@ These tasks can be performed alongside running setup:
 Applications requiring manual login/configuration ASAP:
 
 1. eduroam
-1. NordVPN
+1. NordVPN (+Lynx)
 1. Telegram
 1. Spotify
