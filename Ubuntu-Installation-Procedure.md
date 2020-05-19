@@ -17,14 +17,8 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
 	1. `cd .dotfiles`
 	1. `./install.sh`
 1. Reboot
-1. Set default terminal to Kitty
+1. Set default terminal
 	1. `sudo update-alternatives --config x-terminal-emulator`
-1. Manually update badfont (if necessary)
-	1. `cd ~/Projects`
-	1. `git clone https://chuahou@github.com/chuahou/badfont.git`
-	1. `cd badfont`
-	1. Use fontforge to generate font
-	1. `cp *.ttf ~/.fonts/`
 1. Setup ibus and ibus-mozc
 	1. Use gnome-control-center to add Japanese (Mozc)
 	1. Setup shortcuts in Mozc for Hiragana mode (dammit Mozc)
