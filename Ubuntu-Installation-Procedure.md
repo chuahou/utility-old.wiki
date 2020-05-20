@@ -12,10 +12,15 @@ This is for my quick reference of steps I take when setting up a new Ubuntu syst
 	1. `./setup_nonsudo.sh`
 1. Use GNOME tweaks to change fonts, disable suspend on lid close and set acceleration profile to flat
 1. Clone and install dotfiles
-	1. `cd ~`
-	1. `git clone https://chuahou@github.com/chuahou/dotfiles.git .dotfiles`
-	1. `cd .dotfiles`
+	1. `cd ~/Projects`
+	1. `git clone https://chuahou@github.com/chuahou/dotfiles.git dotfiles`
+	1. `cd dotfiles`
 	1. `./install.sh`
+1. Clone knowledge repo
+	1. `cd ~/Projects`
+	1. `git clone https://chuahou@github.com/chuahou/knowledge.git knowledge`
+	1. `cd knowledge`
+	1. `git submodule update --init --recursive`
 1. Reboot
 1. Set default terminal
 	1. `sudo update-alternatives --config x-terminal-emulator`
