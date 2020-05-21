@@ -1,6 +1,7 @@
 This is for my quick reference of steps I take when setting up a new Ubuntu system.
 
 1. Perform partitioning on original system if dual boot
+	1. [Disable RST](https://discourse.ubuntu.com/t/ubuntu-installation-on-computers-with-intel-r-rst-enabled/15347) if necessary
 1. Boot live USB and perform installation
 1. `sudo apt install git`
 1. Clone this repo:
